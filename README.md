@@ -1,5 +1,24 @@
 # Wasser — Water Consumption UX
 
+### Every drop counts. Make your habits visible.
+
+**[Try the interactive demo →](https://mofasa7.github.io/water-consumption-ux/simulation/)** · No installation · Simulated household data
+
+[![Wasser dashboard concept with a daily goal ring, usage categories and weekly consumption chart](Abbildungen/dashboard_home_1781020407394.png)](https://mofasa7.github.io/water-consumption-ux/simulation/)
+
+*Dashboard concept. Click the image to explore the browser simulation: add water usage, change your daily goal and save practical tips.*
+
+<details>
+<summary><strong>More interface concepts — statistics, tips and rewards</strong></summary>
+
+| Consumption statistics | Saving tips | Rewards concept |
+| :---: | :---: | :---: |
+| ![Statistics interface concept](Abbildungen/statistics_stacked_area_1781020427844.png) | ![Saving tips interface concept](Abbildungen/tips_tricks_1781020460949.png) | ![Rewards interface concept](Abbildungen/bonus_rewards_1781020474107.png) |
+
+*Coursework design concepts; the interactive simulation uses a refined interpretation of these screens.*
+
+</details>
+
 **Mensch-Maschine-Interaktion coursework · HTW Berlin**
 
 A mobile UX concept that helps people in tenant households understand their water consumption and develop more conscious everyday habits. This repository brings together the design report, interface mockups and a clickable browser simulation.
